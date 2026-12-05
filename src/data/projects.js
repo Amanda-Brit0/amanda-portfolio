@@ -66,6 +66,7 @@ export const projects = [
     number: '06',
     semester: '6º SEMESTRE',
     title: 'GREENHOUSE',
+    completionDate: '04 de dezembro de 2026',
     image: IMAGES.projects.greenhouse,
     description: 'O Greenhouse é um sistema multiplataforma para gerenciamento de uma floricultura. A aplicação permite administrar a gestão da floricultura em uma única plataforma.',
     technologies: ['Swift', 'Kotlin', 'PostgreSQL', 'Docker'],
